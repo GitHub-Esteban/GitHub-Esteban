@@ -77,3 +77,10 @@ flowchart LR
 
 ---
 
+## 🤝 Let's Chat!
+
+I'd love to hear from you! 🎉 Whether it's data architecture, platform engineering, or a gnarly data problem you're wrestling with, I'm all ears.
+Say hi on [LinkedIn](https://www.linkedin.com/in/Esteban-pina), or
+[**open an issue here**](https://github.com/GitHub-Esteban/GitHub-Esteban/issues/new?title=%F0%9F%91%8B+Hello+Esteban) and ask me anything. I read every single one! 😊
+
+Thanks for stopping by!
