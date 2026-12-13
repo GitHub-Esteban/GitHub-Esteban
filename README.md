@@ -13,12 +13,31 @@ Welcome to my corner of GitHub!  I love building data platforms that are reliabl
 
 ---
 
-## 🧭 About Me
+## 😄 About Me
 
-- 🔭 Working on: democratizing data
-- 🌱 Learning: AI tooling
-- 👯 Open to collaborate on: Open Source Data Projects
-- 💬 Ask me about: data modeling, pipeline orchestration, cost optimization, data governance
+- 🔭 These days I'm busy **democratizing data**, so everyone gets a seat at the data table!
+- 🌱 Currently having a blast learning **AI tooling**
+- 👯 Always up for teaming up on **open source data projects**. Come build with me!
+- 💬 Happy to nerd out about **data modeling, pipeline orchestration, cost optimization, and data governance**
+
+<details>
+<summary><b>🗺️ Peek at how I think about a data platform</b> <i>(click to expand!)</i></summary>
+<br>
+
+```mermaid
+flowchart LR
+    A[(Sources<br/>Apps · APIs · DBs)] -->|CDC / Events| B[Ingest<br/>Kafka]
+    B --> C[Process<br/>Spark · Flink]
+    C --> D[(Lakehouse<br/>Iceberg)]
+    D --> E[Transform<br/>dbt]
+    E --> F[(Warehouse<br/>Snowflake · BigQuery)]
+    F --> G[Serve<br/>BI · ML · Reverse ETL]
+    H{{Orchestrate<br/>Airflow · Dagster}} -.-> B & C & E
+    I{{Observe<br/>Great Expectations · Monte Carlo}} -.-> D & F
+```
+
+</details>
+
 
 ---
 
