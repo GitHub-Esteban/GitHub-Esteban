@@ -38,45 +38,42 @@ flowchart LR
 
 </details>
 
+---
+
+## 🧰 My Tech Stack
+
+**💻 Languages**<br>
+<a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /></a>
+<a href="https://en.wikipedia.org/wiki/SQL"><img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL" /></a>
+
+**⚡ Processing & Streaming**<br>
+<a href="https://spark.apache.org"><img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white" alt="Apache Spark" /></a>
+<a href="https://kafka.apache.org"><img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" alt="Apache Kafka" /></a>
+<a href="https://flink.apache.org"><img src="https://img.shields.io/badge/Apache%20Flink-E6526F?style=flat&logo=apacheflink&logoColor=white" alt="Apache Flink" /></a>
+<a href="https://www.getdbt.com"><img src="https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white" alt="dbt" /></a>
+
+**🎼 Orchestration**<br>
+<a href="https://airflow.apache.org"><img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" alt="Apache Airflow" /></a>
+<a href="https://dagster.io"><img src="https://img.shields.io/badge/Dagster-4F43DD?style=flat&logo=dagster&logoColor=white" alt="Dagster" /></a>
+
+**🗄️ Storage & Warehousing**<br>
+<a href="https://www.snowflake.com"><img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white" alt="Snowflake" /></a>
+<a href="https://www.databricks.com"><img src="https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white" alt="Databricks" /></a>
+<a href="https://cloud.google.com/bigquery"><img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white" alt="BigQuery" /></a>
+<a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
+<a href="https://iceberg.apache.org"><img src="https://img.shields.io/badge/Apache%20Iceberg-3C8DBC?style=flat&logoColor=white" alt="Apache Iceberg" /></a>
+
+**☁️ Cloud & Infrastructure**<br>
+<a href="https://aws.amazon.com"><img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS" /></a>
+<a href="https://cloud.google.com"><img src="https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="GCP" /></a>
+<a href="https://www.terraform.io"><img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white" alt="Terraform" /></a>
+<a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" /></a>
+<a href="https://kubernetes.io"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" alt="Kubernetes" /></a>
+
+**🔍 Data Quality & Observability**<br>
+<a href="https://greatexpectations.io"><img src="https://img.shields.io/badge/Great%20Expectations-FF6310?style=flat&logoColor=white" alt="Great Expectations" /></a>
+<a href="https://www.montecarlodata.com"><img src="https://img.shields.io/badge/Monte%20Carlo-1B1F3B?style=flat&logoColor=white" alt="Monte Carlo" /></a>
+<a href="https://grafana.com"><img src="https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white" alt="Grafana" /></a>
 
 ---
 
-## 🛠️ Tech Stack
-
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-
-**Processing & Streaming**
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
-![Apache Flink](https://img.shields.io/badge/Apache%20Flink-E6526F?style=flat&logo=apacheflink&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
-
-**Orchestration**
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
-![Dagster](https://img.shields.io/badge/Dagster-4F43DD?style=flat&logo=dagster&logoColor=white)
-
-**Storage & Warehousing**
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Apache Iceberg](https://img.shields.io/badge/Apache%20Iceberg-3C8DBC?style=flat&logoColor=white)
-
-**Cloud & Infrastructure**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-
-**Data Quality & Observability**
-![Great Expectations](https://img.shields.io/badge/Great%20Expectations-FF6310?style=flat&logoColor=white)
-![Monte Carlo](https://img.shields.io/badge/Monte%20Carlo-1B1F3B?style=flat&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
-
-## 🤝 Let's Connect
-
-I'm always happy to talk about data architecture, platform engineering, or interesting data problems.
-Reach out on [LinkedIn](https://www.linkedin.com/in/Esteban-pina).
