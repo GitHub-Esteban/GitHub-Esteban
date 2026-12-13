@@ -1,8 +1,10 @@
-# Hi, I'm Esteban 👋
+<h1 align="left">Hey there, I'm Esteban! 👋✨</h1>
 
-### Senior Data Engineer · Long Beach, CA
+<a href="https://github.com/GitHub-Esteban">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=29B5E8&vCenter=true&width=600&lines=Senior+Data+Engineer+%C2%B7+Long+Beach%2C+CA+%F0%9F%8C%B4;I+make+data+flow+%F0%9F%8C%8A;Raw+data+in%2C+happy+insights+out+%F0%9F%8E%89;Data+is+better+when+everyone+can+use+it!" alt="Typing intro" />
+</a>
 
-I design and build reliable, scalable data platforms that turn raw data into trusted, analytics- and ML-ready products.
+Welcome to my corner of GitHub!  I love building data platforms that are reliable, scalable, and genuinely fun to work with, turning messy raw data into trusted products that power analytics and ML. If it moves data, I'm probably excited about it!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Esteban-pina)
 
