@@ -6,7 +6,10 @@
 
 Welcome to my corner of GitHub!  I love building data platforms that are reliable, scalable, and genuinely fun to work with, turning messy raw data into trusted products that power analytics and ML. If it moves data, I'm probably excited about it!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Esteban-pina)
+<p align="left">
+  <a href="https://www.linkedin.com/in/Esteban-pina"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/GitHub-Esteban/GitHub-Esteban/issues/new?title=%F0%9F%91%8B+Question+for+Esteban&body=Ask+me+anything+about+data+engineering!"><img src="https://img.shields.io/badge/Ask%20me%20anything-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ask me anything" /></a>
+</p>
 
 ---
 
