@@ -52,16 +52,6 @@ I design and build reliable, scalable data platforms that turn raw data into tru
 ![Monte Carlo](https://img.shields.io/badge/Monte%20Carlo-1B1F3B?style=flat&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
 
----
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GitHub-Esteban&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GitHub-Esteban&layout=compact&hide_border=true" alt="Top languages" />
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 I'm always happy to talk about data architecture, platform engineering, or interesting data problems.
